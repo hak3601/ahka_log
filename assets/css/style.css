@@ -243,3 +243,18 @@ a:hover { color: var(--killarney); }
 .tab-yt, .tab-yt > span { font-family: var(--font-ui); }
 .tab-yt > span { top: 0; }
 .tab > span:lang(my) { top: 2px; }
+
+/* ---------- About page ---------- */
+.lang-switch { display: flex; justify-content: center; gap: 8px; margin-top: 18px; }
+.about { padding-top: 30px; }
+.about-lang { font-size: 1.05rem; }
+.about-lang p { margin: 0 0 1.1em; }
+.about-lang h3 { font-size: 1.12rem; color: var(--accent); margin: 1.8em 0 .6em; }
+.about-lang ul { padding-left: 1.2em; }
+.about-lang li { margin-bottom: .6em; }
+.about-lang strong { color: var(--ink); }
+.about-lang:lang(en) { font-family: var(--font-ui); line-height: 1.75; }
+.js .about-lang[hidden] { display: none; }
+.about-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; padding-top: 20px; border-top: 1px dashed var(--line); font-family: var(--font-ui); }
+.about-links a { padding: 7px 16px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); }
+.about-links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
