@@ -265,3 +265,4 @@ a:hover { color: var(--killarney); }
 .tab-thoughts:hover { border-color: #593737; color: #593737; }
 .sec-thoughts .post-header .ep-row { border-bottom-color: #cdb4b0; }
 .ep-num:lang(my) { font-family: var(--font-my); font-weight: 600; padding: 3px 10px 1px; letter-spacing: 0; }
+.brand, .brand-name { font-family: var(--font-ui); }
