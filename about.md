@@ -80,7 +80,7 @@ There is plenty of information out there, but an accurate guide in your own lang
 
 <footer class="about-links" lang="en">
   <a href="{{ site.facebook_url }}" target="_blank" rel="noopener">📘 Facebook</a>
-  <a href="{{ site.youtube_url }}" target="_blank" rel="noopener">▶️ YouTube · Ah-Ka</a>
+  <a href="{{ site.youtube_url }}" target="_blank" rel="noopener">▶️ YouTube · @ahka_log</a>
   <a href="{{ '/' | relative_url }}">🌐 AhKa Log</a>
 </footer>
 
