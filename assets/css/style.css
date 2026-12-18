@@ -225,3 +225,7 @@ a.dot:hover { border-color: var(--accent); color: var(--accent); text-decoration
 .ep-topic { color: var(--hemlock); }
 a:hover { color: var(--killarney); }
 .hero-kicker { color: var(--leaf); }
+
+/* text selection highlight: William #3a686c */
+::selection { background: #3a686c; color: #fff; }
+::-moz-selection { background: #3a686c; color: #fff; }
