@@ -13,9 +13,9 @@
   --radius: 14px;
   --shadow: 0 1px 2px rgba(80, 55, 35, .06), 0 6px 20px rgba(80, 55, 35, .06);
 
-  --font-ko: "Gowun Batang", "Noto Serif KR", serif;
+  --font-ko: "Malgun Gothic", "맑은 고딕", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
   --font-my: "Noto Serif Myanmar", "Noto Sans Myanmar", "Padauk", "Myanmar Text", serif;
-  --font-ui: "Gowun Dodum", "Noto Sans Myanmar", system-ui, sans-serif;
+  --font-ui: "Malgun Gothic", "맑은 고딕", "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans Myanmar", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
