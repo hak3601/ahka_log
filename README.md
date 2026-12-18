@@ -2,7 +2,7 @@
 
 AhKa Log: the Burmese series 「ကိုရီးယား ပညာရေး」 (한국 교육 이야기) on Korean education, collected from Facebook.
 
-Live site (once GitHub Pages is on): **https://hak3601.github.io/arkarlog/**
+Live site (once GitHub Pages is on): **https://hak3601.github.io/ahka_log/**
 
 ## Adding an episode
 
@@ -24,7 +24,7 @@ Repo **Settings → Pages → Build and deployment**: Source = *Deploy from a br
 ```sh
 bundle install
 bundle exec jekyll serve
-# open http://localhost:4000/arkarlog/
+# open http://localhost:4000/ahka_log/
 ```
 
 ## Where things are

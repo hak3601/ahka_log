@@ -8,9 +8,9 @@ description: >-
 author: Ah-Ka
 lang: my
 
-# GitHub Pages address: https://hak3601.github.io/arkarlog
+# GitHub Pages address: https://hak3601.github.io/ahka_log
 url: "https://hak3601.github.io"
-baseurl: "/arkarlog"
+baseurl: "/ahka_log"
 
 # Optional: link to the Facebook page
 facebook_url: "https://www.facebook.com/arkarlog"
