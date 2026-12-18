@@ -1,0 +1,31 @@
+---
+layout: default
+title: 나의 생각
+permalink: /thoughts/
+---
+{% assign thoughts = site.posts | where_exp: "p", "p.categories contains 'thoughts'" %}
+<section class="page-head">
+  <h1 lang="ko">나의 생각</h1>
+  <p class="tagline" lang="my">ကိုရီးယားမှာ နေရင်း တွေးမိ၊ ခံစားမိတာလေးတွေ</p>
+</section>
+
+{% if thoughts.size > 0 %}
+<div class="cards">
+  {% for p in thoughts %}
+  <article class="card has-post" lang="{{ p.lang | default: 'my' }}">
+    <a class="card-link" href="{{ p.url | relative_url }}">
+      {% if p.image %}<div class="card-cover"><img src="{{ p.image | relative_url }}" alt="" loading="lazy"></div>{% endif %}
+      <div class="card-body">
+        <h2 class="card-title">{{ p.title }}</h2>
+        <p class="card-excerpt">{{ p.excerpt | strip_html | truncate: 120 }}</p>
+      </div>
+    </a>
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+<div class="empty">
+  <p lang="my">မကြာမီ တင်ပါမယ်</p>
+  <p lang="ko">곧 올라옵니다</p>
+</div>
+{% endif %}

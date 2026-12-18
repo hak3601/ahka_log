@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="post" lang="{{ page.lang | default: 'my' }}">
+  <header class="post-header">
+    <div class="ep-row"><span class="ep-num">나의 생각</span></div>
+    <h1 class="post-title">{{ page.title }}</h1>
+  </header>
+  {% if page.image %}<figure class="post-cover"><img src="{{ page.image | relative_url }}" alt="{{ page.title }}"></figure>{% endif %}
+  <div class="post-content">
+    {{ content }}
+  </div>
+  {% if page.facebook and page.facebook != "" %}
+  <footer class="post-footer">
+    <a class="fb-link" href="{{ page.facebook }}" rel="noopener">Facebook မှာ မူရင်း post ကို ဖတ်ရန် →</a>
+  </footer>
+  {% endif %}
+</article>
+<p class="back-link"><a href="{{ '/thoughts/' | relative_url }}">← 나의 생각</a></p>

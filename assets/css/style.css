@@ -199,3 +199,23 @@ a.dot:hover { border-color: var(--accent); color: var(--accent); text-decoration
 .card .ep-row { margin-bottom: 8px; }
 .card-title { line-height: 1.7; }
 .post-header .ep-row { padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 20px; }
+
+/* ---------- header with category tabs ---------- */
+.site-header .wrap.header-top { height: 56px; }
+.about-link { font-family: var(--font-ui); font-size: .92rem; color: var(--ink-soft); padding: 5px 12px; border-radius: 999px; }
+.about-link:hover, .about-link[aria-current="page"] { background: var(--accent-soft); color: var(--accent); text-decoration: none; }
+.tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 10px; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 6px 16px 5px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink-soft); font-family: var(--font-ui); font-size: .92rem; line-height: 1.7; white-space: nowrap; }
+.tab :lang(my), .tab:lang(my) { font-family: var(--font-my); line-height: 1.7; }
+.tab:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.tab[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.tab-yt svg { color: #e62117; }
+.tab-yt:hover svg { color: #e62117; }
+.back-link { max-width: 680px; margin: 22px auto 0; font-family: var(--font-ui); }
+
+/* stronger divider under the EP label */
+.post-header .ep-row { border-bottom: 1.5px solid #d2bc9c; }
+.site-header .wrap.tabs { height: auto; justify-content: flex-start; align-items: center; }
+.tab > span { line-height: 1.5; }
+.tab > span:lang(my) { padding-top: 2px; }

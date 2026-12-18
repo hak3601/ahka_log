@@ -1,13 +1,24 @@
+{% assign url = page.url %}
+{% assign in_thoughts = false %}{% if url contains '/thoughts/' %}{% assign in_thoughts = true %}{% endif %}
+{% assign in_series = false %}{% if url == '/' or url contains '/ep/' or url == '/episodes/' %}{% assign in_series = true %}{% endif %}
 <header class="site-header">
-  <div class="wrap">
+  <div class="wrap header-top">
     <a class="brand" href="{{ '/' | relative_url }}">
       <span class="brand-mark" aria-hidden="true">🌿</span>
       <span class="brand-name">{{ site.title }}</span>
     </a>
-    <nav class="site-nav">
-      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
-      <a href="{{ '/episodes/' | relative_url }}"{% if page.url == '/episodes/' %} aria-current="page"{% endif %}>Episodes</a>
-      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
-    </nav>
+    <a class="about-link" href="{{ '/about/' | relative_url }}"{% if url == '/about/' %} aria-current="page"{% endif %}>About</a>
   </div>
+  <nav class="wrap tabs" aria-label="Categories">
+    <a class="tab" href="{{ '/' | relative_url }}"{% if in_series %} aria-current="page"{% endif %}>
+      <span lang="my">{{ site.series_title }}</span> · <span lang="ko">{{ site.series_title_ko }}</span>
+    </a>
+    <a class="tab" lang="ko" href="{{ '/thoughts/' | relative_url }}"{% if in_thoughts %} aria-current="page"{% endif %}>나의 생각</a>
+    {% if site.youtube_url %}
+    <a class="tab tab-yt" href="{{ site.youtube_url }}" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>
+      YouTube <span aria-hidden="true">↗</span>
+    </a>
+    {% endif %}
+  </nav>
 </header>

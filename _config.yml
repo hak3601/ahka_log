@@ -14,6 +14,7 @@ baseurl: "/arkarlog"
 
 # Optional: link to the Facebook page
 facebook_url: "https://www.facebook.com/arkarlog"
+youtube_url: "https://www.youtube.com/@ahka_log"
 
 timezone: Asia/Seoul
 permalink: /ep/:slug/
@@ -33,6 +34,13 @@ defaults:
     values:
       layout: post
       lang: my
+  # 나의 생각: posts in thoughts/_posts/
+  - scope:
+      path: "thoughts"
+      type: posts
+    values:
+      layout: thought
+      permalink: /thoughts/:slug/
 
 exclude:
   - README.md
