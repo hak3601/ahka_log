@@ -1,11 +1,11 @@
 ---
 layout: default
-title: 나의 생각
+title: အတွေးစများ
 permalink: /thoughts/
 ---
-{% assign thoughts = site.posts | where_exp: "p", "p.categories contains 'thoughts'" %}
+{% assign thoughts = site.posts | where_exp: "p", "p.categories contains 'thoughts'" | sort: "order" %}
 <section class="page-head">
-  <h1 lang="ko">나의 생각</h1>
+  <h1 lang="my">အတွေးစများ</h1>
   <p class="tagline" lang="my">ကိုရီးယားမှာ နေရင်း တွေးမိ၊ ခံစားမိတာလေးတွေ</p>
 </section>
 

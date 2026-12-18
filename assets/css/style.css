@@ -258,3 +258,10 @@ a:hover { color: var(--killarney); }
 .about-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; padding-top: 20px; border-top: 1px dashed var(--line); font-family: var(--font-ui); }
 .about-links a { padding: 7px 16px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); }
 .about-links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+/* ---------- အတွေးစများ section: Congo Brown #593737 ---------- */
+.sec-thoughts { --accent: #593737; --accent-soft: #efe4e2; --killarney: #7a4a4a; }
+.tab-thoughts[aria-current="page"] { background: #593737; border-color: #593737; color: #fff; }
+.tab-thoughts:hover { border-color: #593737; color: #593737; }
+.sec-thoughts .post-header .ep-row { border-bottom-color: #cdb4b0; }
+.ep-num:lang(my) { font-family: var(--font-my); font-weight: 600; padding: 3px 10px 1px; letter-spacing: 0; }
