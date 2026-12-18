@@ -1,0 +1,22 @@
+---
+layout: default
+title: Episodes
+permalink: /episodes/
+---
+<section class="page-head">
+  <h1>{{ site.series_title }}</h1>
+  <p class="tagline">အပိုင်းအားလုံး · <span lang="ko">전체 목차</span></p>
+</section>
+
+<ol class="toc">
+  {% for slot in site.data.episodes %}
+  {% assign p = site.posts | where: "episode", slot.ep | first %}
+  <li{% unless p %} class="is-soon"{% endunless %}>
+    <span class="toc-num">{% if slot.ep < 10 %}0{% endif %}{{ slot.ep }}</span>
+    <span class="toc-main">
+      <span class="toc-topic" lang="ko">{{ slot.topic }}</span>
+      {% if p %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% else %}<span class="soon">မကြာမီ</span>{% endif %}
+    </span>
+  </li>
+  {% endfor %}
+</ol>

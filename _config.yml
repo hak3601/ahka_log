@@ -1,0 +1,42 @@
+title: "AhKa Log · 아카 로그"
+series_title: "ကိုရီးယား ပညာရေး"
+series_title_ko: "한국 교육 이야기"
+tagline: "ကိုရီးယားမှာ ပညာသင်ချင်တဲ့ မိတ်ဆွေတွေအတွက် ကိုရီးယား ပညာရေးစနစ်အကြောင်း တစ်ပိုင်းချင်း မျှဝေထားပါတယ်။"
+description: >-
+  A Burmese-language series on Korean education and university life,
+  first shared on the Ah-Ka's Log Facebook page.
+author: Ah-Ka
+lang: my
+
+# GitHub Pages address: https://hak3601.github.io/arkarlog
+url: "https://hak3601.github.io"
+baseurl: "/arkarlog"
+
+# Optional: link to the Facebook page
+facebook_url: "https://www.facebook.com/arkarlog"
+
+timezone: Asia/Seoul
+permalink: /ep/:slug/
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: true   # keep Facebook-style line breaks exactly as pasted
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      lang: my
+
+exclude:
+  - README.md
+  - _templates
+  - Gemfile
+  - Gemfile.lock
+  - vendor

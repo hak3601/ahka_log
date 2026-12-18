@@ -1,0 +1,29 @@
+{% comment %} include.slot = one entry from site.data.episodes {% endcomment %}
+{% assign slot = include.slot %}
+{% assign p = site.posts | where: "episode", slot.ep | first %}
+{% if p %}
+<article class="card has-post">
+  <a class="card-link" href="{{ p.url | relative_url }}">
+    {% assign cover = p.image | default: slot.cover %}{% if cover %}<div class="card-cover"><img src="{{ cover | relative_url }}" alt="" loading="lazy"></div>{% endif %}
+    <div class="card-body">
+      <div class="ep-row">
+        <span class="ep-num">EP {% if slot.ep < 10 %}0{% endif %}{{ slot.ep }}</span>
+        <span class="ep-topic" lang="ko">{{ slot.topic }}</span>
+      </div>
+      <h2 class="card-title">{{ p.title }}</h2>
+      <p class="card-excerpt">{{ p.excerpt | strip_html | truncate: 120 }}</p>
+    </div>
+  </a>
+</article>
+{% else %}
+<article class="card is-soon{% if slot.cover %} has-cover{% endif %}" aria-label="Coming soon">
+  {% if slot.cover %}<div class="card-cover"><img src="{{ slot.cover | relative_url }}" alt="" loading="lazy"></div>{% endif %}
+  <div class="card-body">
+    <div class="ep-row">
+      <span class="ep-num">EP {% if slot.ep < 10 %}0{% endif %}{{ slot.ep }}</span>
+      <span class="ep-topic" lang="ko">{{ slot.topic }}</span>
+    </div>
+    <p class="soon">မကြာမီ တင်ပါမယ် · 곧 올라옵니다</p>
+  </div>
+</article>
+{% endif %}

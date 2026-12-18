@@ -1,0 +1,18 @@
+{% comment %} Row of numbered episode links; include.current = episode number {% endcomment %}
+<nav class="series-nav" aria-label="Series episodes">
+  <p class="series-nav-title">{{ site.series_title }} · <span lang="ko">{{ site.series_title_ko }}</span></p>
+  <ol>
+    {% for slot in site.data.episodes %}
+      {% assign sp = site.posts | where: "episode", slot.ep | first %}
+      <li>
+        {% if slot.ep == include.current %}
+        <span class="dot is-current" aria-current="page" title="{{ slot.topic }}">{{ slot.ep }}</span>
+        {% elsif sp %}
+        <a class="dot" href="{{ sp.url | relative_url }}" title="{{ slot.topic }}">{{ slot.ep }}</a>
+        {% else %}
+        <span class="dot is-soon" title="{{ slot.topic }}">{{ slot.ep }}</span>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ol>
+</nav>

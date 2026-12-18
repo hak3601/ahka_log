@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<section class="hero">
+  <p class="hero-kicker">{{ site.title }} · Series</p>
+  <h1>{{ site.series_title }}</h1>
+  <p class="hero-ko" lang="ko">{{ site.series_title_ko }}</p>
+  <p class="tagline">{{ site.tagline }}</p>
+  {% assign first = site.posts | where: "episode", 1 | first %}
+  {% if first %}<a class="btn" href="{{ first.url | relative_url }}">အပိုင်း ၁ ကနေ စဖတ်ရန် →</a>{% endif %}
+</section>
+
+<div class="cards">
+  {% for slot in site.data.episodes %}
+    {% include post-card.html slot=slot %}
+  {% endfor %}
+</div>

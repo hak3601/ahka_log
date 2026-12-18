@@ -1,0 +1,62 @@
+# The series table of contents.
+# `topic` is the short Korean keyword shown on the home page.
+# A post in _posts/ with `episode: N` fills in slot N automatically;
+# slots without a post show as "coming soon".
+- ep: 1
+  topic: 초·중·고등학교
+  cover: /assets/images/ep01.jpg
+- ep: 2
+  topic: 대학과 대학원
+  cover: /assets/images/ep02.jpg
+- ep: 3
+  topic: 교육열
+  cover: /assets/images/ep03.jpg
+- ep: 4
+  topic: 상대평가
+  cover: /assets/images/ep04.jpg
+- ep: 5
+  topic: 명문대와 학벌
+  cover: /assets/images/ep05.jpg
+- ep: 6
+  topic: 성적
+  cover: /assets/images/ep06.jpg
+- ep: 7
+  topic: 학점제
+  cover: /assets/images/ep07.jpg
+- ep: 8
+  topic: 다전공
+  cover: /assets/images/ep08.jpg
+- ep: 9
+  topic: 수강신청
+  cover: /assets/images/ep09.jpg
+- ep: 10
+  topic: 팀플
+  cover: /assets/images/ep10.jpg
+- ep: 11
+  topic: 족보
+  cover: /assets/images/ep11.jpg
+- ep: 12
+  topic: 전과
+  cover: /assets/images/ep12.jpg
+- ep: 13
+  topic: 장학금
+  cover: /assets/images/ep13.jpg
+- ep: 14
+  topic: 휴학
+  cover: /assets/images/ep14.jpg
+- ep: 15
+  topic: 교환학생
+  cover: /assets/images/ep15.jpg
+- ep: 16
+  topic: 선후배와 새터
+  cover: /assets/images/ep16.jpg
+- ep: 17
+  topic: 교수님
+  cover: /assets/images/ep17.jpg
+- ep: 18
+  topic: 졸업
+- ep: 19
+  topic: 졸업 그 후
+  cover: /assets/images/ep19.jpg
+- ep: 20
+  topic: 시리즈를 마치며
