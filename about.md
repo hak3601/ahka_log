@@ -5,7 +5,7 @@ permalink: /about/
 ---
 <section class="page-head about-head">
   <h1>About Me</h1>
-  <p class="tagline">Ah-Ka · 아까 · ထက်အာကာ</p>
+  <p class="tagline">Ah-Ka · 아카 · ထက်အာကာ</p>
   <div class="lang-switch" role="tablist" aria-label="Language">
     <button class="chip is-active" data-lang="my" lang="my">မြန်မာ</button>
     <button class="chip" data-lang="ko" lang="ko">한국어</button>
@@ -38,7 +38,7 @@ permalink: /about/
 
 <section class="about-lang" data-lang="ko" lang="ko" markdown="1">
 
-안녕하세요, 아까(Ah-Ka)입니다.
+안녕하세요, 아카(Ah-Ka)입니다.
 
 미얀마의 작은 마을에서 자랐고, 지금은 한국에서 공부하고 있습니다. 대학 어학당에서 한국어를 처음 배웠고, 한국에서 컴퓨터공학 학사를 마친 뒤 지금은 일반대학원에서 컴퓨터공학 석사 과정을 밟고 있습니다.
 
